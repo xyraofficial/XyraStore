@@ -1,0 +1,80 @@
+========================================
+XYRA FF STORE - BYETHOST SETUP GUIDE
+========================================
+
+KREDENSIAL BYETHOST:
+--------------------
+cPanel URL: https://byethost.com/cpanel
+Username: b15_40251191
+Database: b15_40251191_xyra_database
+Website: http://xyraofficial.byethost15.com
+
+LANGKAH INSTALL:
+----------------
+
+1. BUAT DATABASE
+   - Login ke cPanel
+   - Buka "MySQL Databases"
+   - Create new database: "xyra_database"
+   - Database lengkap: b15_40251191_xyra_database
+
+2. IMPORT DATABASE
+   - Buka phpMyAdmin
+   - Pilih database b15_40251191_xyra_database
+   - Klik tab "Import"
+   - Upload file SQL Anda
+   - Klik "Go"
+
+3. UPLOAD FILE
+   - Login cPanel → File Manager
+   - Masuk ke folder "htdocs"
+   - Delete semua file default (index.html, dll)
+   - Upload semua file dari ZIP ini
+   - Extract jika perlu
+
+4. SET PERMISSIONS
+   - Folder "uploads" → chmod 755
+   - Folder "uploads/profiles" → chmod 755
+
+5. TEST WEBSITE
+   - Buka: http://xyraofficial.byethost15.com
+   - Login dengan akun admin Anda
+   - Test chat widget (klik icon chat di kiri bawah)
+   - Chat AI seharusnya berfungsi!
+
+FITUR YANG SUDAH DIKONFIGURASI:
+-------------------------------
+✅ Database: ByetHost MySQL
+✅ Chat Agent: Google Gemini API (tidak diblokir!)
+✅ Upload files: Ready
+✅ Admin panel: Ready
+✅ Payment methods: DANA, OVO, SeaBank
+
+CATATAN PENTING:
+----------------
+- Chat Agent menggunakan Gemini API
+- ByetHost TIDAK memblokir API eksternal
+- Chat akan berfungsi 100%
+- Pastikan login sebelum test chat
+
+TROUBLESHOOTING:
+----------------
+Jika chat tidak berfungsi:
+1. Pastikan sudah login
+2. Buka browser console (F12)
+3. Lihat error yang muncul
+4. Cek error_log di cPanel
+
+KEAMANAN:
+---------
+⚠️ PENTING: Ganti password cPanel Anda segera!
+- cPanel → Password & Security
+- Setelah ganti, update config.php (DB_PASS)
+
+SUPPORT:
+--------
+WhatsApp: +62 895-3258-44493
+Email: xyraofficialsupportsup@gmail.com
+
+File ini dibuat: 25 Oktober 2025
+Hosting: ByetHost (Free)
